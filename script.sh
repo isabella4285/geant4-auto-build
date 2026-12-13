@@ -1,3 +1,4 @@
+cat > ~/g4run.sh << 'EOF'
 #!/bin/bash
 # Uso: ~/g4run.sh NOME_DO_EXEMPLO   (ex.: B1, B3a, B4a, B5)
 G4SRC=$HOME/geant4/geant4-v11.3.2/examples
@@ -44,4 +45,4 @@ EXE=$(find . -maxdepth 1 -type f -executable ! -name "*.sh" ! -name "*.cmake" | 
 if [ -z "$EXE" ]; then echo "Executável não encontrado"; exit 1; fi
 "$EXE"
 EOF
-#chmod +x ~/g4run.sh
+chmod +x ~/g4run.sh
